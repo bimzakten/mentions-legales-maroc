@@ -1,0 +1,179 @@
+# Copyright (C) 2026 Bimz Akten
+# This file is distributed under the GPL v2 or later.
+msgid ""
+msgstr ""
+"Project-Id-Version: Mentions légales Maroc pour factures 1.0.0\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/mentions-legales-maroc\n"
+"POT-Creation-Date: 2026-12-17 01:21+0000\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-Generator: mkpot.py\n"
+"X-Domain: mentions-legales-maroc\n"
+
+#: includes/class-mlm-woocommerce.php:81
+msgid "15 chiffres"
+msgstr ""
+
+#: includes/class-mlm-renderer.php:49
+#: includes/class-mlm-settings.php:121
+msgid "Adresse"
+msgstr ""
+
+#: includes/class-mlm-settings.php:123
+msgid "Adresse postale de l’entreprise."
+msgstr ""
+
+#: includes/class-mlm-settings.php:146
+msgid "Afficher le titre"
+msgstr ""
+
+#: includes/class-mlm-settings.php:153
+msgid "Ajoute le bloc dans les emails de commande et sur la page de confirmation de commande. Nécessite WooCommerce."
+msgstr ""
+
+#: includes/class-mlm-settings.php:158
+msgid "Ajoute un champ facultatif à la commande et affiche l’ICE saisi dans le bloc. Utile pour les ventes entre entreprises."
+msgstr ""
+
+#: includes/class-mlm-settings.php:321
+msgid "Attributs facultatifs :"
+msgstr ""
+
+#: includes/class-mlm-settings.php:269
+msgid "Ces informations sont affichées par le shortcode [mentions_legales] et, si WooCommerce est actif, dans les emails de commande et sur la page de confirmation."
+msgstr ""
+
+#: includes/class-mlm-settings.php:148
+msgid "Décochez pour afficher uniquement la liste des mentions."
+msgstr ""
+
+#: includes/class-mlm-renderer.php:77
+#: includes/class-mlm-settings.php:136
+msgid "Email"
+msgstr ""
+
+#: includes/class-mlm-renderer.php:53
+#: includes/class-mlm-settings.php:96
+msgid "ICE"
+msgstr ""
+
+#: includes/class-mlm-woocommerce.php:80
+msgid "ICE de votre entreprise (facultatif)"
+msgstr ""
+
+#: includes/class-mlm-renderer.php:82
+#: includes/class-mlm-woocommerce.php:142
+msgid "ICE du client"
+msgstr ""
+
+#: includes/class-mlm-settings.php:98
+msgid "Identifiant commun de l’entreprise : 15 chiffres. Seuls les chiffres sont conservés."
+msgstr ""
+
+#: includes/class-mlm-woocommerce.php:85
+msgid "Identifiant commun de l’entreprise, si vous commandez pour une entreprise."
+msgstr ""
+
+#: includes/class-mlm-renderer.php:57
+#: includes/class-mlm-settings.php:101
+msgid "Identifiant fiscal (IF)"
+msgstr ""
+
+#: includes/class-mlm-settings.php:52
+msgid "Mentions légales"
+msgstr ""
+
+#: includes/class-mlm-settings.php:197
+#: includes/class-mlm-settings.php:198
+msgid "Mentions légales Maroc"
+msgstr ""
+
+#: includes/class-mlm-settings.php:93
+msgid "Nom commercial ou raison sociale tel qu’il doit apparaître sur la facture."
+msgstr ""
+
+#: includes/class-mlm-renderer.php:69
+#: includes/class-mlm-settings.php:116
+msgid "Numéro de TVA"
+msgstr ""
+
+#: includes/class-mlm-settings.php:118
+msgid "Numéro de TVA ou d’assujettissement, si vous en avez un."
+msgstr ""
+
+#: includes/class-mlm-settings.php:113
+msgid "Numéro d’article d’imposition à la taxe professionnelle."
+msgstr ""
+
+#: includes/class-mlm-settings.php:103
+msgid "Numéro d’identification fiscale attribué par la Direction générale des impôts."
+msgstr ""
+
+#: includes/class-mlm-settings.php:108
+msgid "Numéro d’immatriculation au registre du commerce."
+msgstr ""
+
+#: includes/class-mlm-renderer.php:65
+#: includes/class-mlm-settings.php:111
+msgid "Patente"
+msgstr ""
+
+#: includes/class-mlm-settings.php:318
+msgid "Placez ce shortcode dans une page, une facture ou un modèle d’email :"
+msgstr ""
+
+#: includes/class-mlm-renderer.php:44
+#: includes/class-mlm-settings.php:91
+msgid "Raison sociale"
+msgstr ""
+
+#: includes/class-mlm-renderer.php:61
+#: includes/class-mlm-settings.php:106
+msgid "Registre du commerce (RC)"
+msgstr ""
+
+#: includes/class-mlm-settings.php:143
+msgid "Titre affiché au-dessus des mentions. Laissez vide pour ne rien afficher."
+msgstr ""
+
+#: includes/class-mlm-settings.php:141
+msgid "Titre du bloc"
+msgstr ""
+
+#: includes/class-mlm-renderer.php:73
+#: includes/class-mlm-settings.php:131
+msgid "Téléphone"
+msgstr ""
+
+#: includes/class-mlm-settings.php:316
+msgid "Utilisation"
+msgstr ""
+
+#: includes/class-mlm-settings.php:126
+msgid "Ville"
+msgstr ""
+
+#: includes/class-mlm-settings.php:151
+msgid "WooCommerce : affichage automatique"
+msgstr ""
+
+#: includes/class-mlm-settings.php:156
+msgid "WooCommerce : champ « ICE du client »"
+msgstr ""
+
+#: includes/class-mlm-settings.php:325
+msgid "ajoute l’ICE du client (vente entre entreprises)."
+msgstr ""
+
+#: includes/class-mlm-settings.php:326
+msgid "ajoute une classe CSS au bloc."
+msgstr ""
+
+#: includes/class-mlm-settings.php:324
+msgid "masque le titre pour cet affichage."
+msgstr ""
+
+#: includes/class-mlm-settings.php:323
+msgid "remplace le titre du bloc."
+msgstr ""
